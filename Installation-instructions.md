@@ -7,7 +7,7 @@ Henshin is generally installed via update site. Hence, to install
 Henshin, open Eclipse, go to *Help -\> Install New Software\...* and use
 one of the following update site URLs:
 
--   **Current release** (1.8.0):
+-   **Current release** (1.8.1):
     <http://download.eclipse.org/modeling/emft/henshin/updates/release> (tested with Eclipse 2022-12; for newer versions, use the nightly)
      
 -   **Nightly build**:
