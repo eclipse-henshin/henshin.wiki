@@ -1,10 +1,7 @@
 
 This page contains **installation instructions** for
-[Henshin](Home "wikilink"). Henshin is a plug-in for recent versions
-of the Eclipse Modeling Tools. To obtain
-the most recent Eclipse version, go to the [download
-page](https://www.eclipse.org/downloads/packages/) and download the
-Eclipse Modeling Tools.
+[Henshin](Home "wikilink"). Henshin is an Eclipse plug-in and assumes the Eclipse Modeling Tools as a baseline (see [download
+page](https://www.eclipse.org/downloads/packages/)).
 
 Henshin is generally installed via update site. Hence, to install
 Henshin, open Eclipse, go to *Help -\> Install New Software\...* and use
