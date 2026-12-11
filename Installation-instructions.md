@@ -1,7 +1,7 @@
 
 This page contains **installation instructions** for
 [Henshin](Home "wikilink"). Henshin is a plug-in for recent versions
-of the Eclipse Modeling Tools (last tested version: 2022-12). To obtain
+of the Eclipse Modeling Tools. To obtain
 the most recent Eclipse version, go to the [download
 page](https://www.eclipse.org/downloads/packages/) and download the
 Eclipse Modeling Tools.
@@ -10,10 +10,10 @@ Henshin is generally installed via update site. Hence, to install
 Henshin, open Eclipse, go to *Help -\> Install New Software\...* and use
 one of the following update site URLs:
 
--   **Current release**:
+-   **Current release** (last version with tested support: 2022-12):
     <http://download.eclipse.org/modeling/emft/henshin/updates/release>
     (1.8.0)
--   **Nightly build**:
+-   **Nightly build** (last version with tested support: 2026-12):
     <http://download.eclipse.org/modeling/emft/henshin/updates/nightly>
 
 **Features** At a minimum, install the Henshin SDK feature. Version
